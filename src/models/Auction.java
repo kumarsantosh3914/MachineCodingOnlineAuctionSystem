@@ -62,4 +62,8 @@ public class Auction {
     public double getAverageBidLimit() {
         return (lowestBidLimit + highestBidLimit) / 2.0;
     }
+
+    public List<Bid> getBids() {
+        return new ArrayList<>();
+    }
 }
