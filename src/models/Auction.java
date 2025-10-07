@@ -64,6 +64,6 @@ public class Auction {
     }
 
     public List<Bid> getBids() {
-        return new ArrayList<>();
+        return bids;
     }
 }
